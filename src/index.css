@@ -1,0 +1,68 @@
+:root {
+  --color-fondo: #12203a;
+  --color-superficie: #1b2c4f;
+  --color-superficie-clara: #24365c;
+  --color-texto: #f1e9d8;
+  --color-texto-tenue: #b9c2d6;
+  --color-acento: #c9a227;
+  --color-acento-suave: #e6c65c;
+  --color-error: #d16269;
+  --borde: 1px solid rgba(241, 233, 216, 0.12);
+  --radio: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: system-ui, sans-serif;
+}
+
+h1, h2, h3 { margin: 0 0 0.4em; }
+a { color: var(--color-acento-suave); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font-family: inherit; cursor: pointer; }
+
+.barra-navegacion {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 32px; background: var(--color-superficie); border-bottom: var(--borde);
+}
+.marca { font-size: 1.2rem; font-weight: 700; color: var(--color-texto); }
+.enlaces-nav { display: flex; align-items: center; gap: 20px; }
+.enlaces-nav a { color: var(--color-texto-tenue); font-weight: 500; }
+.enlaces-nav a:hover { color: var(--color-acento-suave); }
+.usuario-actual { font-size: 0.8rem; color: var(--color-texto-tenue); display: flex; align-items: center; gap: 8px; }
+.insignia-rol { background: var(--color-acento); color: #1a1204; padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 0.7rem; }
+.boton-logout { background: transparent; border: 1px solid var(--color-error); color: var(--color-error); padding: 6px 14px; border-radius: var(--radio); font-size: 0.85rem; }
+.boton-logout:hover { background: rgba(209, 98, 105, 0.15); }
+.boton-login-nav { background: var(--color-acento); color: #1a1204; padding: 8px 18px; border-radius: var(--radio); font-weight: 600; }
+
+.pantalla-carga { display: flex; align-items: center; justify-content: center; height: 100vh; color: var(--color-texto-tenue); }
+.pagina-login { display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 70px); padding: 24px; }
+.tarjeta-login { background: var(--color-superficie); border: var(--borde); border-radius: var(--radio); padding: 40px; width: 100%; max-width: 380px; display: flex; flex-direction: column; gap: 14px; }
+.tarjeta-login h1 { font-size: 1.6rem; text-align: center; }
+.subtitulo { text-align: center; color: var(--color-texto-tenue); margin: 0 0 10px; font-size: 0.9rem; }
+.tarjeta-login label { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; color: var(--color-texto-tenue); }
+.tarjeta-login input { background: var(--color-fondo); border: var(--borde); border-radius: 8px; padding: 10px 12px; color: var(--color-texto); font-size: 0.95rem; }
+.tarjeta-login input:focus { outline: 2px solid var(--color-acento); }
+.tarjeta-login button[type='submit'] { background: var(--color-acento); color: #1a1204; border: none; border-radius: 8px; padding: 12px; font-weight: 600; font-size: 0.95rem; margin-top: 6px; }
+.tarjeta-login button[type='submit']:disabled { opacity: 0.6; cursor: not-allowed; }
+.mensaje-error { background: rgba(209, 98, 105, 0.15); border: 1px solid var(--color-error); color: var(--color-error); padding: 10px 12px; border-radius: 8px; font-size: 0.85rem; }
+.credenciales-demo { margin-top: 10px; padding-top: 14px; border-top: var(--borde); font-size: 0.75rem; color: var(--color-texto-tenue); display: flex; flex-direction: column; gap: 4px; }
+.credenciales-demo code { background: var(--color-fondo); padding: 4px 8px; border-radius: 4px; }
+.volver-inicio { text-align: center; font-size: 0.8rem; margin: 4px 0 0; }
+
+.pagina-contenido { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+.pagina-contenido h1 { font-size: 1.8rem; }
+.detalle-sesion { color: var(--color-texto-tenue); font-size: 0.85rem; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 28px; }
+.tarjeta { background: var(--color-superficie); border: var(--borde); border-radius: var(--radio); padding: 20px; color: inherit; display: block; }
+.tarjeta h3 { font-size: 1.05rem; margin-bottom: 6px; }
+.tarjeta p { color: var(--color-texto-tenue); font-size: 0.85rem; margin: 0; }
+.tarjeta-admin { border-color: var(--color-acento); background: var(--color-superficie-clara); }
+.tarjeta-admin:hover { text-decoration: none; border-color: var(--color-acento-suave); }
+
+.pagina-error { text-align: center; padding-top: 90px; }
+.boton-volver { display: inline-block; margin-top: 16px; background: var(--color-acento); color: #1a1204; padding: 10px 20px; border-radius: var(--radio); font-weight: 600; }
